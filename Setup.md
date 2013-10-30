@@ -2,9 +2,10 @@
 
 ### OS X 10.9
 1. Install pip: sudo easy_install pip
-2. git clone ...
-3. dependencies:  pip install -r requirements.txt
-4. run: python main.py
+2. mysql connector [instructions](http://dev.mysql.com/doc/refman/5.0/en/connector-odbc-installation-binary-macosx.html)
+3. git clone ...
+4. dependencies:  pip install -r requirements.txt
+5. run: python main.py
 
 
 ### Windows 7 64 bit
