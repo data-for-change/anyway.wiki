@@ -3,6 +3,7 @@
 ### OS X 10.9
 1. Install pip: sudo easy_install pip setuptools
 2. Install mysql connector source [instructions](http://dev.mysql.com/doc/refman/5.0/en/connector-odbc-installation-binary-macosx.html)
+2a. This [script](http://www.macminivault.com/mysql-mavericks/) might help too, and also installing [full django stack](http://bitnami.com/stack/django)
 3. git clone ...
 4. dependencies:  pip install -r requirements.txt
 5. run: python main.py
