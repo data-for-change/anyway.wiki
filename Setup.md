@@ -6,7 +6,6 @@
 2a. This [script](http://www.macminivault.com/mysql-mavericks/) might help too, and also installing [full django stack](http://bitnami.com/stack/django)
 3. git clone ...
 4. dependencies:  pip install -r requirements.txt
-5. run: python main.py
 
 
 ### Windows 7 64 bit
@@ -18,6 +17,12 @@
 6. cmd to the anyway directory (e.g. cd C:\Users\Admin\Documents\PycharmProjects\anyway).
 7. run "C:\Program Files (x86)\Microsoft Visual Studio 9.0\Common7\Tools\vsvars32.bat"
 8. run: pip install -r requirements.txt
-9. run: python main.py
 
-We currently use PyCharm for devlopment
+
+We currently use PyCharm for development
+
+## Application setup
+1. Define connection string, e.g., CLEARDB_DATABASE_URL = 'sqlite:///local.db'
+2. First time, create tables: python models.py
+3. run app: python main.py
+4. Browse: http://127.0.0.1:5000
