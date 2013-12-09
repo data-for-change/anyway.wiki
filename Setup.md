@@ -19,10 +19,15 @@
 8. add the pip folder to your path, e.g. PATH=%PATH%;C:\Python27\Scripts\
 9. run: pip install -r requirements.txt
 
-We currently use PyCharm for development
+We currently use PyCharm for development (or not :)
 
 ## Application setup
-1. Define connection string, e.g., CLEARDB_DATABASE_URL = 'sqlite:///local.db'
+1. Define connection string, e.g., CLEARDB_DATABASE_URL = 'sqlite:///local.db' (on Windows: `> set CLEARDB_DATABASE_URL=sqlite:///local.db`
 2. First time, create tables: python models.py
 3. run app: python main.py
 4. Browse: http://127.0.0.1:5000
+5. Upload the data (markers etc.) - python process.py
+
+## Setting up the development and deployment environment
+1. Install git
+1. Pull the code: ...
