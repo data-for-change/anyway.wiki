@@ -16,7 +16,7 @@
 5. git clone anyway from github
 6. cmd to the anyway directory (e.g. cd C:\Users\Admin\Documents\PycharmProjects\anyway).
 7. run "C:\Program Files (x86)\Microsoft Visual Studio 9.0\Common7\Tools\vsvars32.bat"
-8. run: pip install -r requirements.txt
+8. run: pip install -r requirements.txt  (pip should be on your path, or run directly, e.g., C:\Python\Scripts\pip ...)
 
 
 We currently use PyCharm for development
