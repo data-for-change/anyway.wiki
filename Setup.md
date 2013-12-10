@@ -13,16 +13,10 @@
 2. Install [setuptools](http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools) & [pip](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pip)(package manager) and update PATH to python and python/scripts directories (e.g. PATH=%PATH%;C:\Python27\Scripts\)
 3. Install [mysql connector binaries](http://dev.mysql.com/downloads/connector/c/6.0.html#downloads)
 4. Install [VC2008 Express](http://download.microsoft.com/download/A/5/4/A54BADB6-9C3F-478D-8657-93B3FC9FE62D/vcsetup.exe) (alt: mingw)
-5. git clone anyway from github
+5. git clone anyway from github (first install git, e.g. by installing [github for windows](http://windows.github.com/))
 6. cmd to the anyway directory (e.g. cd C:\Users\Admin\Documents\PycharmProjects\anyway).
 7. run "C:\Program Files (x86)\Microsoft Visual Studio 9.0\Common7\Tools\vsvars32.bat"
 8. run: pip install -r requirements.txt
-
-We currently use PyCharm for development (or not :)
-
-## Setting up the development and deployment environment
-1. Install git
-2. Pull the code: ...
 
 ## Local first run
 1. Define connection string, e.g., CLEARDB_DATABASE_URL = 'sqlite:///local.db' (on Windows: `> set CLEARDB_DATABASE_URL=sqlite:///local.db`, bash: export CLEARDB_DATABASE_URL='sqlite:///local.db')
@@ -31,3 +25,5 @@ We currently use PyCharm for development (or not :)
 4. run app: python main.py
 5. Browse: http://127.0.0.1:5000
 
+## IDE
+We currently use PyCharm for development (or not :)
