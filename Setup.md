@@ -18,8 +18,12 @@
 7. run "C:\Program Files (x86)\Microsoft Visual Studio 9.0\Common7\Tools\vsvars32.bat"
 8. run: pip install -r requirements.txt
 
-## Local first run
-1. Define connection string, e.g., CLEARDB_DATABASE_URL = 'sqlite:///local.db' (on Windows: `> set CLEARDB_DATABASE_URL=sqlite:///local.db`, bash: export CLEARDB_DATABASE_URL='sqlite:///local.db')
+## Local First Run
+1. Define connection string:
+
+*  bash: export CLEARDB_DATABASE_URL='sqlite:///local.db'
+*  windows shell: set CLEARDB_DATABASE_URL=sqlite:///local.db`
+
 2. First time, create tables: python models.py
 3. Populate the data (markers etc.) - python process.py
 4. run app: python main.py
