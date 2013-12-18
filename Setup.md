@@ -22,7 +22,7 @@
 1. Define connection string:
 
 *  bash: export CLEARDB_DATABASE_URL='sqlite:///local.db'
-*  windows shell: set CLEARDB_DATABASE_URL=sqlite:///local.db`
+*  windows shell: set CLEARDB_DATABASE_URL="sqlite:///local.db"
 
 2. First time, create tables: python models.py
 3. Populate the data (markers etc.) - python process.py
