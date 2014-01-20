@@ -24,7 +24,7 @@
   * windows shell: set CLEARDB_DATABASE_URL="sqlite:///local.db"
 2. First time, create tables: python models.py
 3. Populate the data (markers etc.) - python process.py
-4. run app: python main.py
+4. run app: python main.py (or: `foreman start` if you installed heroku toolbelt)
 5. Browse: http://127.0.0.1:5000
 
 ## IDE
