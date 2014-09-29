@@ -7,6 +7,12 @@
 3. git clone ...
 4. dependencies:  pip install -r requirements.txt
 
+#### virtualenv setup
+- sudo pip install virtualenvwrapper
+- source /usr/local/bin/virtualenvwrapper.sh (add to ~/.bash_profile | ./bashrc (for Linux))
+- mkvirtualenv anyway
+- pip install -r requirements.txt
+- workon anyway (each time you start working)
 
 ### Windows 7 64 bit
 1. Install [Python 2.7](http://www.python.org/getit/)
