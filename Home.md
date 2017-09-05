@@ -1,1 +1,1 @@
-Welcome to the anyway wiki!
+Welcome to the ANYWAY wiki!
