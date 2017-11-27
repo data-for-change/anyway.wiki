@@ -7,4 +7,5 @@
     * Add its bin folder to your path: `C:\Program Files (x86)\PostgreSQL\9.4\bin\`
 1.  Install [GitHub for windows](http://windows.github.com/) to get the code
 1.  `cd` to the anyway directory
+1.  Download and install Microsoft Visual C++ Compiler for Python 2.7: https://www.microsoft.com/en-us/download/details.aspx?id=44266 
 1.  `pip install -r requirements.txt -r test_requirements.txt`
