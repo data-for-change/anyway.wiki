@@ -4,7 +4,7 @@
     * Command Line: Run this command with Administrator privileges: `SETX /M PATH "%PATH%";C:\Python27;C:\Python27\Scripts`. The new path will be available in the next opened terminal.
     * GUI: `Control Panel > System Properties > Advanced > Environment Variables > System Variables > Path > Edit >` Add `;C:\Python27;C:\Python27\Scripts` to the end of the line.
 1.  Install [PostgreSQL] (http://www.postgresql.org/download/windows/) ( __x86 version! even if you have 64 bit os__ )
-    * Add its bin folder to your path: `C:\Program Files (x86)\PostgreSQL\9.4\bin\`
+    * Add its bin folder to your path: `C:\Program Files (x86)\PostgreSQL\<version>\bin\`, for example, for version 9.4 add `C:\Program Files (x86)\PostgreSQL\9.4\bin\`
 1.  Install [GitHub for windows](http://windows.github.com/) to get the code
 1.  `cd` to the anyway directory
 1.  Download and install Microsoft Visual C++ Compiler for Python 2.7 (https://www.microsoft.com/en-us/download/details.aspx?id=44266)
