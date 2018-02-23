@@ -8,4 +8,5 @@
 1.  Install [GitHub for windows](http://windows.github.com/) to get the code
 1.  `cd` to the anyway directory
 1.  Download and install Microsoft Visual C++ Compiler for Python 2.7 (https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+1. Download visual-cpp-build-tools http://landinghub.visualstudio.com/visual-cpp-build-tools
 1.  `pip install -r requirements.txt -r test_requirements.txt`
