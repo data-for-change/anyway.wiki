@@ -10,3 +10,6 @@
 1.  Download and install Microsoft Visual C++ Compiler for Python 2.7 (https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 1. Download visual-cpp-build-tools http://landinghub.visualstudio.com/visual-cpp-build-tools
 1.  `pip install -r requirements.txt -r test_requirements.txt`
+
+Currently, the packages pyproj and psycopg2 are failing to install so for both of them, you need to download and install the cp27 win32 version, even if you have a 64 bit Windows version installed.
+http://www.stickpeople.com/projects/python/win-psycopg/
